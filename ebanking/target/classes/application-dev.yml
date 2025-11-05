@@ -1,0 +1,16 @@
+server:
+  port: 8055
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/ebanking?createDatabaseIfNotExist=true
+    username: root
+    password: 345
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
